@@ -1,3 +1,5 @@
+$dian^t$
+
 en: day
 
 fr: jour
