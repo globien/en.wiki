@@ -1,3 +1,5 @@
-test
+en: lightning war
 
-test
+fr: guerra relâmpago
+
+zh: 闪电战
